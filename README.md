@@ -1,6 +1,6 @@
-# AI Tool Directories (189, all links verified)
+# AI Tool Directories (190, all links verified)
 
-A hand-verified list of **189 live AI tool directories** to submit your AI tool to. Every link was checked in July 2026 - we started from 213 candidates and removed 25 dead ones that still appear on older lists.
+A hand-verified list of **190 live AI tool directories** to submit your AI tool to. Every link was checked in July 2026 - we started from 213 candidates and removed 25 dead ones that still appear on older lists.
 
 > Full guide with tier strategy, submission kit checklist, and FAQ: [150+ AI Tool Directories to Submit Your AI Tool](https://appscribed.com/ai-tool-directories/)
 
@@ -171,7 +171,7 @@ A hand-verified list of **189 live AI tool directories** to submit your AI tool 
 | WhatstheBigData.com | https://whatsthebigdata.com/ai-tools |
 | Yet Another AI Tool Directory | https://yaatd.com |
 
-## Launch platforms (10)
+## Launch platforms (11)
 
 | Directory | Link |
 |---|---|
@@ -180,6 +180,7 @@ A hand-verified list of **189 live AI tool directories** to submit your AI tool 
 | aiyouneed | https://aiyouneed.com |
 | Deeplaunch.io | https://deeplaunch.io |
 | launch-list | https://launch-list.org |
+| Launch Llama | https://tools.launchllama.co |
 | launched | https://launched.site |
 | Launch Vault | https://www.launchvault.dev |
 | OpenHunts | https://openhunts.com |
